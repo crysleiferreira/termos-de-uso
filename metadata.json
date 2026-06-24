@@ -1,0 +1,6 @@
+{
+  "name": "Termos e Privacidade",
+  "description": "Tela de apresentação dos Termos de Uso e Política de Privacidade para o aplicativo de finanças off-line.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
